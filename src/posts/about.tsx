@@ -2,10 +2,8 @@ import GreenLink from "@/components/GreenLink";
 
 export const about = (
   <p>
-    Currently studying (Ma) Integrated Design Research, at KISD, Th Köln. Finished my Bachelor studies at Code &amp;
-    Context, Th Köln. Currently working on <GreenLink href="https://garments.digital/">Garments.Digital</GreenLink> an
-    online platform allowing for the creation of digital fashion items. My thesis explored the topic of digital fashion,
-    using text-to-image models and deep-learning, in a participatory design approach. Currently exploring dark ecologies
-    in a model based research approach.
+    Finished my (Ma) degree Integrated Design Research, at KISD, Th Köln. Completed my Bachelor studies at Code &amp;
+    Context, Th Köln. Working at <GreenLink href="https://sprinteins.com/en/">SprintEins GmbH</GreenLink>. My bachelor thesis explored the topic of digital fashion,
+    using text-to-image models and deep-learning, in a participatory design approach. My master thesis focuses on sabotage in the age of artificial intelligence, <GreenLink href="https://saaabot.xyz/">saaabot.xyz</GreenLink>. I was fortunate enough to interview leading researchers and practitioners in the field. Currently in the process of reviewing my thesis and preparing it for publication through the <GreenLink href="https://rrrreflect.org/">Rrrreflect</GreenLink> magazine.
   </p>
 );

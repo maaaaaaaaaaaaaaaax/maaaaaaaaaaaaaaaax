@@ -4,7 +4,7 @@ import Sidebar from "@/components/Sidebar";
 export default function Home() {
   return (
     <>
-      <PostView title="Maaaaax" />
+      <PostView title="" />
       <Sidebar />
     </>
   );
