@@ -1,23 +1,24 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
+@theme {
+  --color-fuchsia-300: #e7b7ef;
+  --color-blue-300: #919cff;
+  --color-green-300: #beef4a;
+  --shadow-fuchsia: 0px 0px 20px #e7b7ef, inset 0px 0px 40px #e7b7ef;
+  --shadow-blue: 0px 0px 5px #919cff, inset 0px 0px 15px #919cff;
+}
 
-body  {
+body {
   color: #ffffff;
   background-color: #000000;
- }
-
- .scrollbar-hidden::-webkit-scrollbar {
-  display: none;
 }
 
-.scrollbar-hidden {
-  scrollbar-width: none; /* Firefox */
-}
+@utility scrollbar-hidden {
+  scrollbar-width: none;
 
-.w-110{
-  width: 550px;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 @keyframes gradientAnimation {
@@ -32,11 +33,22 @@ body  {
   }
 }
 
-.caption{
-  font-size: 9rem;
-  line-height: 9.9rem;
+@utility caption {
   background-clip: text;
   color: transparent;
   background-size: 200% 100%;
   animation: gradientAnimation 10s ease infinite;
+}
+
+.post-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.post-body img,
+.post-body video {
+  width: 100%;
+  border: 1px solid var(--color-gray-600);
+  border-radius: var(--radius-lg);
 }
