@@ -4,9 +4,9 @@ import SmallWrapper from "./SmallWrapper";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "Github", href: "https://github.com/Erpix3lt" },
+  { label: "Github", href: "https://github.com/maaaaaaaaaaaaaaaax" },
   { label: "Mail", href: "mailto:maximilian.schmalenbach@hotmail.com" },
-  { label: "Thesis", href: "https://git.coco.study/mschmal2/thesis" },
+  { label: "Thesis", href: "https://saaabot.xyz/" },
 ];
 
 export default function NavBar() {
