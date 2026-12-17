@@ -57,7 +57,7 @@ export default {
 - Escape JSX characters in text: `{"{"}`, `&lt;`, `&gt;`, `&amp;`. Use `{" "}` before an element at the start of a new line.
 - Every `<img>` needs a meaningful `alt`.
 - A looping, silent video works like a GIF: `controls autoPlay muted loop playsInline`. Otherwise use `controls playsInline`.
-- The title is shown very large. A single word longer than about 10 characters breaks mid-word, so prefer titles with spaces between words (e.g. "Garments Digital", not "Garments.Digital").
+- The title is shown very large. A single word longer than about 12 characters breaks mid-word on phones, so prefer titles with spaces between words (e.g. "Garments Digital", not "Garments.Digital").
 - No code comments.
 - If only one post is left, the array still needs to be an array: `[onlyPost]`.
 
