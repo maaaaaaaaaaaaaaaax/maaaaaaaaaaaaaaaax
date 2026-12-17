@@ -5,6 +5,7 @@ export type Post = {
   slug: string;
   title: string;
   date: string;
+  preview: string;
   body: ReactNode;
 };
 

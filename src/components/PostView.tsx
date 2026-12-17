@@ -3,7 +3,7 @@ import LargeWrapper from "./LargeWrapper";
 
 export default function PostView({ title, body }: { title: string; body?: ReactNode }) {
   return (
-    <article className="px-4 md:px-5">
+    <article className="w-full px-4 pt-20 md:w-2/3 md:px-5 md:pt-4 lg:w-3/4">
       <LargeWrapper>
         <h1 className="caption wrap-anywhere text-6xl md:text-8xl lg:text-[9rem]/[9.9rem] bg-linear-to-r/srgb from-fuchsia-300 to-green-300">
           {title}

@@ -41,7 +41,7 @@ npm run start
 
 In Claude Code, run `/add-post` with the text and media. To do it by hand:
 
-1. Copy `src/posts/garments-digital.tsx` to `src/posts/<slug>.tsx` and set `slug`, `title`, `date` (YYYY-MM-DD) and `body`.
+1. Copy `src/posts/garments-digital.tsx` to `src/posts/<slug>.tsx` and set `slug`, `title`, `date` (YYYY-MM-DD), `preview` (one short sentence, two lines max in the sidebar) and `body`.
 2. Import it in `src/posts/index.ts` and add it to the `posts` array.
 3. Put images and videos in `public/posts/<slug>/` and reference them as `/posts/<slug>/file.png`.
 

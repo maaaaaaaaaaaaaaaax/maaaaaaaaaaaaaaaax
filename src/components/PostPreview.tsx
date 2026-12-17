@@ -15,6 +15,7 @@ export default function PostPreview({ post }: { post: Post }) {
         <SmallWrapper>
           <p className="text-sm">{post.title}</p>
         </SmallWrapper>
+        <p className="mt-1 text-xs line-clamp-2">{post.preview}</p>
       </LargeWrapper>
     </Link>
   );

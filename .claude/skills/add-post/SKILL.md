@@ -17,14 +17,15 @@ Posts are plain TSX modules. There is no Markdown, CMS or content library, and n
 ## Steps
 
 1. **Collect the content.** You need a title, a date (`YYYY-MM-DD`, default today), the body text, and any media files. Ask only for what is missing.
-2. **Choose the slug.** Lowercase kebab-case from the title, e.g. `garments-digital`. It must be unique among the files in `src/posts/`. The filename, the `slug` field and the media folder all use the same slug.
-3. **Copy the media** into `public/posts/<slug>/` with short lowercase names (`cover.png`, `demo.mp4`).
+2. **Write the preview.** One sentence of about 70 characters (two lines at most in the sidebar, which clips anything longer). It is also the page's meta description. Derive it from the body unless the user gives one.
+3. **Choose the slug.** Lowercase kebab-case from the title, e.g. `garments-digital`. It must be unique among the files in `src/posts/`. The filename, the `slug` field and the media folder all use the same slug.
+4. **Copy the media** into `public/posts/<slug>/` with short lowercase names (`cover.png`, `demo.mp4`).
    - Images: png, jpg or webp.
    - Video: mp4 with H.264. Convert `.mov` or other formats if ffmpeg is available: `ffmpeg -i in.mov -c:v libx264 -pix_fmt yuv420p -movflags +faststart -an out.mp4` (drop `-an` to keep sound).
    - Tell the user about any file over about 10 MB and offer to compress it.
-4. **Write `src/posts/<slug>.tsx`** following the template below.
-5. **Register it** in `src/posts/index.ts`: add `import <camelCaseSlug> from "./<slug>";` and put it in the array passed to `posts`.
-6. **Verify:** run `npm run build && npm run lint`. The build output must list `/posts/<slug>`.
+5. **Write `src/posts/<slug>.tsx`** following the template below.
+6. **Register it** in `src/posts/index.ts`: add `import <camelCaseSlug> from "./<slug>";` and put it in the array passed to `posts`.
+7. **Verify:** run `npm run build && npm run lint`. The build output must list `/posts/<slug>`.
 
 ## Template
 
@@ -34,8 +35,9 @@ import type { Post } from ".";
 
 export default {
   slug: "garments-digital",
-  title: "Garments.Digital",
+  title: "Garments Digital",
   date: "2023-11-21",
+  preview: "Turning prints into animated 3D T-shirt mockups, right in the browser.",
   body: (
     <>
       <p>
@@ -55,6 +57,7 @@ export default {
 - Escape JSX characters in text: `{"{"}`, `&lt;`, `&gt;`, `&amp;`. Use `{" "}` before an element at the start of a new line.
 - Every `<img>` needs a meaningful `alt`.
 - A looping, silent video works like a GIF: `controls autoPlay muted loop playsInline`. Otherwise use `controls playsInline`.
+- The title is shown very large. A single word longer than about 10 characters breaks mid-word, so prefer titles with spaces between words (e.g. "Garments Digital", not "Garments.Digital").
 - No code comments.
 - If only one post is left, the array still needs to be an array: `[onlyPost]`.
 

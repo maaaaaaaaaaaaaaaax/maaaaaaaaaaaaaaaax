@@ -5,6 +5,7 @@ export default {
   slug: "garments-digital",
   title: "Garments Digital",
   date: "2023-10-25",
+  preview: "Turning prints into animated 3D T-shirt mockups, right in the browser.",
   body: (
     <>
       <p>
