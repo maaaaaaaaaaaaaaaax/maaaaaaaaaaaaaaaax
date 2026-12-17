@@ -39,7 +39,9 @@ npm run start
 
 ## Adding a post
 
-1. Copy `src/posts/example.tsx` to `src/posts/<slug>.tsx` and set `slug`, `title`, `date` (YYYY-MM-DD) and `body`.
+In Claude Code, run `/add-post` with the text and media. To do it by hand:
+
+1. Copy `src/posts/garments-digital.tsx` to `src/posts/<slug>.tsx` and set `slug`, `title`, `date` (YYYY-MM-DD) and `body`.
 2. Import it in `src/posts/index.ts` and add it to the `posts` array.
 3. Put images and videos in `public/posts/<slug>/` and reference them as `/posts/<slug>/file.png`.
 
