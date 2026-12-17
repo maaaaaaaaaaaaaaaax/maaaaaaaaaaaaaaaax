@@ -1,6 +1,7 @@
-Currently studying at KISD, TH Koeln (MA, Integrated Design Research) <br>
-Finished my BA studies Code and Context, Th Koeln
+KISD Alumni, TH Koeln (MA, Integrated Design Research) <br>
+BA studies at Code and Context, Th Koeln
 <br><br>
+- https://saaabot.xyz/ <br>
 - https://proposal-i.vercel.app/
 - https://proposal-ii.vercel.app/
 - https://garments.digital/ <br>
